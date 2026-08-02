@@ -54,6 +54,7 @@ Full step-by-step, QA checklist, and compliance checklist: [PLAYBOOK.md](PLAYBOO
 ```
 build_playable.py   # config-driven builder — edit CONFIG, run
 PLAYBOOK.md         # the full process: data pull, image prep, QA, ship
+CONCEPTS.md         # 50 playable concepts + conversion-scoring rubric (Latico scored first)
 skill/SKILL.md      # Claude Code skill — copy to ~/.claude/skills/pdp-playable/
 examples/           # built example (Latico Leathers Callie Sling)
 ```
